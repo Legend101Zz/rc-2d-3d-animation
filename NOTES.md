@@ -10,3 +10,6 @@ Working notes for rc-2d-3d-animation.
 
 ### 2023-11-30
 - Extract the log line so the slow path is only taken when it is needed.
+
+### 2023-12-01
+- Split the request handler so the error survives the round trip instead of being flattened.
