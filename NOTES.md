@@ -13,3 +13,6 @@ Working notes for rc-2d-3d-animation.
 
 ### 2023-12-01
 - Split the request handler so the error survives the round trip instead of being flattened.
+
+### 2024-03-03
+- Pin the test fixture so the message is written once and read by everyone.
