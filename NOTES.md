@@ -16,3 +16,6 @@ Working notes for rc-2d-3d-animation.
 
 ### 2024-03-03
 - Pin the test fixture so the message is written once and read by everyone.
+
+### 2024-04-09
+- Document the input validation so the cost is paid once instead of once per page.
