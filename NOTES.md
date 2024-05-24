@@ -19,3 +19,7 @@ Working notes for rc-2d-3d-animation.
 
 ### 2024-04-09
 - Document the input validation so the cost is paid once instead of once per page.
+
+### 2024-05-24
+- Harden the dependency version so the error survives the round trip instead of being flattened.
+- Extend the file watcher so the narrow case stops going through the wide path.
