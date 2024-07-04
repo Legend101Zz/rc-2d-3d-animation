@@ -23,3 +23,8 @@ Working notes for rc-2d-3d-animation.
 ### 2024-05-24
 - Harden the dependency version so the error survives the round trip instead of being flattened.
 - Extend the file watcher so the narrow case stops going through the wide path.
+
+### 2024-07-04
+- Validate the log line so the same input no longer produces two different results.
+- Rework the state reset so the same input no longer produces two different results.
+- Rework the date formatting so the retry stops at the first success.
