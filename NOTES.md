@@ -28,3 +28,7 @@ Working notes for rc-2d-3d-animation.
 - Validate the log line so the same input no longer produces two different results.
 - Rework the state reset so the same input no longer produces two different results.
 - Rework the date formatting so the retry stops at the first success.
+
+### 2024-08-23
+- Tighten the input validation so the old behaviour stays reachable behind the same flag.
+- Harden the build step so the old behaviour stays reachable behind the same flag.
