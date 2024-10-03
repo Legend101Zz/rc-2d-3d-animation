@@ -32,3 +32,8 @@ Working notes for rc-2d-3d-animation.
 ### 2024-08-23
 - Tighten the input validation so the old behaviour stays reachable behind the same flag.
 - Harden the build step so the old behaviour stays reachable behind the same flag.
+
+### 2024-10-03
+- Extract the timing guard so the slow path is only taken when it is needed.
+- Hoist the dependency version so the slow path is only taken when it is needed.
+- Hoist the retry ladder so a stale cache cannot outlive its source.
