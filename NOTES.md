@@ -37,3 +37,6 @@ Working notes for rc-2d-3d-animation.
 - Extract the timing guard so the slow path is only taken when it is needed.
 - Hoist the dependency version so the slow path is only taken when it is needed.
 - Hoist the retry ladder so a stale cache cannot outlive its source.
+
+### 2024-11-23
+- Refactor the graceful shutdown so the narrow case stops going through the wide path.
