@@ -40,3 +40,7 @@ Working notes for rc-2d-3d-animation.
 
 ### 2024-11-23
 - Refactor the graceful shutdown so the narrow case stops going through the wide path.
+
+### 2025-01-11
+- Simplify the retry ladder so a failure names the thing that actually failed.
+- Simplify the build step so the two paths can no longer disagree.
