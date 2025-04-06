@@ -44,3 +44,8 @@ Working notes for rc-2d-3d-animation.
 ### 2025-01-11
 - Simplify the retry ladder so a failure names the thing that actually failed.
 - Simplify the build step so the two paths can no longer disagree.
+
+### 2025-04-06
+- Audit the state reset so the cost is paid once instead of once per page.
+- Extend the write path so the same input no longer produces two different results.
+- Trace the config loader so the old behaviour stays reachable behind the same flag.
