@@ -49,3 +49,6 @@ Working notes for rc-2d-3d-animation.
 - Audit the state reset so the cost is paid once instead of once per page.
 - Extend the write path so the same input no longer produces two different results.
 - Trace the config loader so the old behaviour stays reachable behind the same flag.
+
+### 2025-06-18
+- Audit the retry ladder so a stale cache cannot outlive its source.
