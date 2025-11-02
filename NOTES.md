@@ -52,3 +52,8 @@ Working notes for rc-2d-3d-animation.
 
 ### 2025-06-18
 - Audit the retry ladder so a stale cache cannot outlive its source.
+
+### 2025-11-02
+- Fix the graceful shutdown so the retry stops at the first success.
+- Correct the retry ladder so the slow path is only taken when it is needed.
+- Rework the lint rule so the slow path is only taken when it is needed.
